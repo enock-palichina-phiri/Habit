@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Habit Bridge</string>
+    <string name="nav_today">Today</string>
+    <string name="nav_timer">Timer</string>
+    <string name="nav_alarms">Alarms</string>
+    <string name="nav_progress">Progress</string>
+    <string name="new_habit">New Habit</string>
+    <string name="edit_habit">Edit Habit</string>
+    <string name="save_habit">Save Habit</string>
+    <string name="focus_timer">Focus Timer</string>
+    <string name="alarms_title">Alarms</string>
+    <string name="progress_title">Progress</string>
+    <string name="cd_add_habit">Add new item</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_app_logo">Habit Bridge logo</string>
+</resources>

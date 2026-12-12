@@ -1,0 +1,6 @@
+{
+  "name": "Habit Bridge",
+  "description": "High-contrast dark-mode habit reminder, focus timer, and alarm app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
